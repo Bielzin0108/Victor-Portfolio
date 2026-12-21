@@ -1,23 +1,26 @@
-# Victor-Portfolio
+# Victor Portfolio — React Edition
 
-Portfólio profissional de Victor de Andrade Batista, com foco em Análise de Dados e Business Intelligence.
+Portfólio profissional de Victor Batista, pensado para networking e oportunidades em Análise de Dados e Business Intelligence.
 
-## Tecnologias
-- HTML5
-- CSS3 (layout responsivo e media queries)
-- JavaScript puro (menu mobile acessível)
+## Stack
+- React
+- Vite
+- Framer Motion (animações)
+- Lucide React (ícones)
+- CSS responsivo e componentes reutilizáveis
 
-## Recursos
-- Seções: Início, Sobre, Habilidades, Projetos, Formação e Contato.
-- Menu responsivo para desktop, tablet e celular.
-- Menu mobile com suporte a teclado (Escape), clique fora e fechamento ao navegar.
-- Links de contato para WhatsApp, LinkedIn, GitHub e e-mail.
-- Sem dependências, instalação ou etapa de build.
+## Rodar localmente
+```bash
+npm install
+npm run dev
+```
 
-## Executar localmente
-Abra o arquivo `index.html` no navegador.
+## Build
+```bash
+npm run build
+npm run preview
+```
 
-## Publicação na Vercel
-O projeto é estático. Use a raiz do repositório como diretório do projeto e deixe o framework como **Other** (ou detecção automática). Não é necessário comando de build nem diretório de saída.
-
-O repositório está conectado à Vercel para implantação automática a cada push na branch `main`.
+## Deploy na Vercel
+Framework preset: Vite. Build command: `npm run build`. Output directory: `dist`.
+A branch `main` está conectada à Vercel para deploy automático.
